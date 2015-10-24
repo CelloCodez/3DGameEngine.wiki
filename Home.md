@@ -8,4 +8,6 @@ Basic scene loading from an XML file that was originally hand-typed has been imp
 
 Although there is already 3D rendering in the engine, there needs to be a more modular material system so that it is easier to have multiple shaders. It will be waited until after finishing up the Physics and possibly Sound to add this.
 
-Read ideas.txt to get an idea of what I want to do with this in the end.
+A 3D sound engine will be eventually added. The choice of 3D sound engine is still being planned.
+
+Way later on, scripting (most likely JavaScript) will be added. For now, a basic Triggered Event system should work (think OnKeyDown MoveGameObject, and so on, simple enough to contain inside the XML level). The Triggered Event system will still stay in the engine even after scripting is added. This is so simple things don't require scripting and can be done quickly, while scripting is still there for more advanced things or scripted events and stories.
