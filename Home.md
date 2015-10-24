@@ -10,4 +10,4 @@ Although there is already 3D rendering in the engine, there needs to be a more m
 
 A 3D sound engine will be eventually added. The choice of 3D sound engine is still being planned.
 
-Way later on, scripting (most likely JavaScript) will be added. For now, a basic Triggered Event system should work (think OnKeyDown MoveGameObject, and so on, simple enough to contain inside the XML level). The Triggered Event system will still stay in the engine even after scripting is added. This is so simple things don't require scripting and can be done quickly, while scripting is still there for more advanced things or scripted events and stories.
+Way later on, scripting (most likely JavaScript) will be added. For a simple, similar concept, a basic Triggered Event system should work (think OnKeyDown MoveGameObject, and so on, simple enough to contain inside the XML level). The Triggered Event system will still stay in the engine even after scripting is added. This is so simple things don't require scripting and can be done quickly, while scripting is still there for more advanced things or scripted events and stories.
