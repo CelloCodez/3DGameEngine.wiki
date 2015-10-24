@@ -1,6 +1,6 @@
 Welcome!!!
 
-This 3DGameEngine is an attempt to modify a 3D game engine made by BennyQBD (Youtube: thebennybox). The Java version of his game engine has no physics engine, but does have great 3D rendering and input. The goal of this is to add many features to that wonderful engine.
+This project is an attempt to modify the Java version of a 3D game engine made by BennyQBD (Youtube: thebennybox). The Java version of his game engine has no physics engine, but does have 3D rendering, input, and a great framework for an engine. The goal of this is to add many features to that wonderful engine.
 
 There has been a lot of work (although, mostly confusion because of not writing that one necessary line) going on with the physics engine aspect of this for a while. Mesh colliders should be added soon also, so meshes will be easier and plane colliders can just be replaced with mesh colliders instead of being really flat box colliders.
 
